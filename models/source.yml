@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: raw
+    database: USER_DB_LIZARD
+    schema: RAW
+    description: "Schema that stores raw tables (ELT)"
+    tables:
+      - name: user_session_channel
+        identifier: USER_SESSION_CHANNEL
+        description: "userId, sessionId, channel"
+      - name: session_timestamp
+        identifier: SESSION_TIMESTAMP
+        description: "sessionId, ts"
+
+  - name: analytics
+    database: USER_DB_LIZARD
+    schema: ANALYTICS
+    description: "Target schema for analytics models"
+
